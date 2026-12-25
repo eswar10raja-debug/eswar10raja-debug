@@ -91,3 +91,15 @@ A document question-answering application that allows users to upload documents 
 ---
 
 *Building intelligent solutions, learning continuously, and growing as an AI/ML Engineer.*
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eswar10raja-debug&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eswar10raja-debug&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=eswar10raja-debug&theme=tokyonight)
+
+
