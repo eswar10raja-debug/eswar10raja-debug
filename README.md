@@ -45,32 +45,32 @@ I enjoy transforming real-world problems into intelligent software solutions.
 - LiveKit
 
 ---
+### 🚀 Featured Projects
 
-### 💼 Featured Projects
+#### 🏥 ConsultCare AI
+AI-powered healthcare consultation platform connecting doctors and patients.
 
-**1. ConsultCare AI – AI-Powered Healthcare Platform**
+- AI-assisted disease prediction
+- Whisper speech-to-text and BART summarization
+- LiveKit video, audio and chat consultations
 
-An intelligent healthcare platform connecting doctors and patients with AI-assisted consultation features.
+**Tech:** Python | Flask | MySQL | Machine Learning | NLP | LiveKit
 
-- Doctor and patient dashboards.
-- Appointment booking and medical history.
-- Whisper-based speech-to-text.
-- BART-based consultation summarization.
-- ML-based disease suggestions.
-- LiveKit video, audio and chat consultations.
+🔗 [View Project](https://github.com/eswar10raja-debug/Consultcare-AI)
 
-**Tech Stack:** Python, Flask, MySQL, Machine Learning, Whisper, BART, LiveKit.
+---
 
-**2. RAG Document Assistant**
+#### 📚 RAG Document Assistant
+A document-based AI question-answering system using Retrieval-Augmented Generation.
 
-A document question-answering application that allows users to upload documents and retrieve relevant information through natural-language questions.
+- PDF document processing
+- Semantic search using ChromaDB
+- Context-aware question answering
+- Source-based retrieval
 
-- Document upload and processing.
-- Text embeddings and vector search.
-- Context-aware question answering.
-- Source-based document retrieval.
+**Tech:** Python | Flask | MySQL | RAG | ChromaDB | LLM
 
-**Tech Stack:** Python, Flask, MySQL, RAG, ChromaDB, LLM Integration.
+🔗 [Project Repository](#)
 
 ---
 
